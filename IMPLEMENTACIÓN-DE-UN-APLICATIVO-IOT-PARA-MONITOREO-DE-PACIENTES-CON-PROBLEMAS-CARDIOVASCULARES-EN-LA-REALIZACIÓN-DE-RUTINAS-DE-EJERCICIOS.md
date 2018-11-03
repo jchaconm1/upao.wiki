@@ -13,12 +13,12 @@ Para este Proyecto se van a usar un wearable para el levantamiento de la data se
 
 Las rutinas a realizar son las siguientes:
 
-###### - Levantandose.
-###### - Sentandose.
-###### - Acostandose.
-###### - Caminando.
-###### - Caminando Bajando Escaleras.
-###### - Caminando Subiendo Escaleras.
+* Levantandose.
+* Sentandose.
+* Acostandose.
+* Caminando.
+* Caminando Bajando Escaleras.
+* Caminando Subiendo Escaleras.
 
 
 
